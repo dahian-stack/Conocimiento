@@ -1,4 +1,12 @@
+
+#CAMBIO REALIZADO CORRECTAMENTE POR ISAAC
+
+
+
+
 CREATE DATABASE mediapro;
+
+
 
 USE mediapro;
 
